@@ -31,7 +31,13 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
 .env*.local
+
+# Credentials folder (API keys, p8, service accounts)
+credentials/
+credentials.json
 
 # typescript
 *.tsbuildinfo

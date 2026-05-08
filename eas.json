@@ -1,0 +1,39 @@
+{
+  "cli": {
+    "version": ">= 18.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "ios": {
+        "simulator": false
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "ios": {
+        "resourceClass": "m1-medium"
+      },
+      "android": {
+        "buildType": "app-bundle"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "rodrigo.sanchezc@icloud.com",
+        "appleTeamId": "LSD3A5M36P"
+      },
+      "android": {
+        "serviceAccountKeyPath": "./credentials/sanchezdev-18944452278a.json",
+        "track": "internal"
+      }
+    }
+  }
+}
